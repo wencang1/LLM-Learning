@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 安装包（保留 _downloads 里的脚本，忽略 exe/zip）
+_downloads/*.exe
+_downloads/*.zip
+
+# 训练/运行产物（重新运行即可生成）
+code/lesson14/mytokenizer.model
+code/lesson14/mytokenizer.vocab
+code/lesson14/demo_corpus.txt
+code/lesson15/ckpt/
+*.png
+*.log
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

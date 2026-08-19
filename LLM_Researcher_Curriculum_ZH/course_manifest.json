@@ -1,0 +1,171 @@
+{
+  "title": "LLM Researcher Curriculum ZH",
+  "version": "2026-08-17",
+  "target_hardware": [
+    "RTX 4060 8GB",
+    "8x RTX 3090 24GB",
+    "A800 (inspect actual configuration)"
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "slug": "tooling_experiments",
+      "title": "研究工具链：Python、Linux、Git 与可复现实验",
+      "phase": "Phase 0｜研究与计算基础",
+      "weeks": "2–3 周",
+      "prereq": "会运行最基本的 Python；不要求深度学习经验"
+    },
+    {
+      "number": 2,
+      "slug": "math_autodiff",
+      "title": "线性代数、张量与自动微分",
+      "phase": "Phase 0｜研究与计算基础",
+      "weeks": "3–4 周",
+      "prereq": "第 1 章；高中微积分，线性代数可同步补齐"
+    },
+    {
+      "number": 3,
+      "slug": "probability_information_optimization",
+      "title": "概率、信息论与优化",
+      "phase": "Phase 0｜研究与计算基础",
+      "weeks": "4–5 周",
+      "prereq": "第 2 章；基础微积分"
+    },
+    {
+      "number": 4,
+      "slug": "neural_networks",
+      "title": "神经网络、表示学习与泛化",
+      "phase": "Phase 0｜研究与计算基础",
+      "weeks": "3–4 周",
+      "prereq": "第 2–3 章"
+    },
+    {
+      "number": 5,
+      "slug": "text_tokenization",
+      "title": "语言数据、Unicode 与分词",
+      "phase": "Phase 1｜从文本到 Transformer",
+      "weeks": "3 周",
+      "prereq": "第 1–4 章"
+    },
+    {
+      "number": 6,
+      "slug": "attention_transformer",
+      "title": "注意力与 Transformer 架构",
+      "phase": "Phase 1｜从文本到 Transformer",
+      "weeks": "4–5 周",
+      "prereq": "第 2–5 章"
+    },
+    {
+      "number": 7,
+      "slug": "minigpt_from_scratch",
+      "title": "从零构建一个 Decoder-only MiniGPT",
+      "phase": "Phase 1｜从文本到 Transformer",
+      "weeks": "4 周",
+      "prereq": "第 5–6 章；PyTorch 基础"
+    },
+    {
+      "number": 8,
+      "slug": "pretraining_science",
+      "title": "预训练：目标、训练循环与稳定性",
+      "phase": "Phase 2｜预训练科学",
+      "weeks": "4–5 周",
+      "prereq": "第 7 章"
+    },
+    {
+      "number": 9,
+      "slug": "scaling_laws",
+      "title": "缩放定律、计算最优与实验设计",
+      "phase": "Phase 2｜预训练科学",
+      "weeks": "3–4 周",
+      "prereq": "第 3、8 章"
+    },
+    {
+      "number": 10,
+      "slug": "data_engineering",
+      "title": "预训练数据工程、质量与治理",
+      "phase": "Phase 2｜预训练科学",
+      "weeks": "4–6 周",
+      "prereq": "第 5、8–9 章"
+    },
+    {
+      "number": 11,
+      "slug": "gpu_numerics_performance",
+      "title": "GPU、数值精度、显存与性能优化",
+      "phase": "Phase 3｜训练系统与算力",
+      "weeks": "4–5 周",
+      "prereq": "第 7–8 章；能运行 CUDA 版 PyTorch"
+    },
+    {
+      "number": 12,
+      "slug": "distributed_scheduling",
+      "title": "分布式训练、集群调度与容错",
+      "phase": "Phase 3｜训练系统与算力",
+      "weeks": "5–6 周",
+      "prereq": "第 8、11 章；完成单卡稳定基线"
+    },
+    {
+      "number": 13,
+      "slug": "supervised_finetuning",
+      "title": "监督式微调（SFT）与指令数据",
+      "phase": "Phase 4｜后训练与对齐",
+      "weeks": "3–4 周",
+      "prereq": "第 7–8 章；会使用 Transformers/Datasets"
+    },
+    {
+      "number": 14,
+      "slug": "lora_qlora_peft",
+      "title": "LoRA、QLoRA 与参数高效微调",
+      "phase": "Phase 4｜后训练与对齐",
+      "weeks": "3–4 周",
+      "prereq": "第 11、13 章"
+    },
+    {
+      "number": 15,
+      "slug": "preference_reward_dpo",
+      "title": "偏好数据、奖励模型与 DPO",
+      "phase": "Phase 4｜后训练与对齐",
+      "weeks": "4–5 周",
+      "prereq": "第 3、13–14 章"
+    },
+    {
+      "number": 16,
+      "slug": "rlhf_ppo",
+      "title": "强化学习基础与 RLHF/PPO",
+      "phase": "Phase 4｜后训练与对齐",
+      "weeks": "6–8 周",
+      "prereq": "第 3、15 章；建议先做 bandit/小环境，不直接从 LLM PPO 开始"
+    },
+    {
+      "number": 17,
+      "slug": "grpo_reasoning_rlvr",
+      "title": "GRPO、可验证奖励与推理后训练",
+      "phase": "Phase 4｜后训练与对齐",
+      "weeks": "5–7 周",
+      "prereq": "第 15–16 章"
+    },
+    {
+      "number": 18,
+      "slug": "evaluation_safety",
+      "title": "评测、安全、可靠性与测量科学",
+      "phase": "Phase 5｜研究能力与生产化",
+      "weeks": "5–6 周",
+      "prereq": "完成至少一次预训练或后训练实验"
+    },
+    {
+      "number": 19,
+      "slug": "inference_serving",
+      "title": "推理、量化、服务与系统优化",
+      "phase": "Phase 5｜研究能力与生产化",
+      "weeks": "4–5 周",
+      "prereq": "第 11–12、18 章"
+    },
+    {
+      "number": 20,
+      "slug": "interpretability_frontiers_capstone",
+      "title": "机制可解释性、前沿架构与研究员 Capstone",
+      "phase": "Phase 5｜研究能力与生产化",
+      "weeks": "10–16 周（可与求职并行）",
+      "prereq": "完成前 19 章中的核心实验；至少有一次端到端训练经历"
+    }
+  ]
+}

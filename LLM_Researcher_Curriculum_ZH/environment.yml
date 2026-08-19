@@ -1,0 +1,22 @@
+name: llm-course
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pytorch
+  - pytorch-cuda=12.4
+  - numpy
+  - matplotlib
+  - pandas
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - pip:
+      - transformers
+      - datasets
+      - accelerate
+      - peft
+      - trl

@@ -1,0 +1,4 @@
+# Version-sensitive: install only after matching PyTorch/CUDA/compiler on the target node.
+deepspeed
+# flash-attn  # usually install separately with --no-build-isolation after checking compatibility
+# vllm        # preferably use its documented dedicated environment/container

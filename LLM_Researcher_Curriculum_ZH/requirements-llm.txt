@@ -1,0 +1,12 @@
+transformers
+datasets
+tokenizers
+accelerate
+peft
+trl
+sentencepiece
+safetensors
+evaluate
+lm-eval
+mlflow
+bitsandbytes; platform_system == "Linux"
